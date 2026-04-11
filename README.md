@@ -5,8 +5,6 @@
 Focused on building scalable, high-performance mobile and web applications with clean UI and maintainable architecture.  
 Currently exploring **AI, Data Science, and intelligent systems** to evolve into next-generation software engineering.
 
----
-
 ## ⚡ Tech Stack
 
 ### 📱 Mobile App Development
@@ -16,8 +14,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
   <img width="5" />
   <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" height="45" alt="expo logo" />
 </div>
-
----
 
 ### 💻 Frontend + Backend + Tools (Full Stack)
 
@@ -58,8 +54,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
 
 </div>
 
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -70,8 +64,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
   <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Hamzabaloch08&show_icons=true&theme=tokyonight" />
 </p>
 
----
-
 ## 🚀 What I Do
 
 - Build **production-ready mobile applications**
@@ -79,8 +71,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
 - Design **clean and scalable frontend architectures**
 - Focus on **UI/UX quality and performance**
 - Work on **full-stack MERN applications**
-
----
 
 ## 🎯 Current Focus
 
