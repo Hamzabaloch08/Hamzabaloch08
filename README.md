@@ -10,9 +10,9 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
 ### 📱 Mobile App Development
 
 <div align="left">
-  <img src="https://reactnative.dev/img/header_logo.svg" height="45" alt="react native logo" />
-  <img width="5" />
-  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" height="45" alt="expo logo" />
+  <img src="https://reactnative.dev/img/header_logo.svg" height="40" alt="react native logo" />
+  <img width="0" />
+  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" height="40" alt="expo logo" />
 </div>
 
 ### 💻 Frontend + Backend + Tools (Full Stack)
