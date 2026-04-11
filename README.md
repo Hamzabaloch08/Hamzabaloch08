@@ -80,8 +80,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
 - Exploring **AI, Data Science & Automation**
 - Moving towards **Agentic AI systems**
 
----
-
 <p align="center">
   🚀 Built with passion. Always learning. Always improving.
 </p>
