@@ -37,16 +37,6 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" />
 </div>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Hamzabaloch08&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Hamzabaloch08&show_icons=true&theme=tokyonight" />
-</p>
-
 ## 🚀 What I Do
 
 - Build **production-ready mobile applications**
