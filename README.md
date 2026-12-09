@@ -7,34 +7,42 @@ Currently exploring **AI, Data Science, and intelligent systems** to evolve into
 
 ## ⚡ Tech Stack
 
-### 📱 Mobile App Development
+### Mobile App Development
 
 <div align="left">
-  <img src="https://reactnative.dev/img/header_logo.svg" height="40" alt="react native logo" />
-  <img width="0" />
-  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" height="40" alt="expo logo" />
+  <img src="https://reactnative.dev/img/header_logo.svg" width="38" height="38" alt="React Native" />
+  <img src="https://cdn.worldvectorlogo.com/logos/expo-1.svg" width="38" height="38" alt="Expo" />
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Android_Studio_icon_(2023).svg" width="42" height="42" alt="Android Studio" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" width="44" height="44" alt="Xcode" />
+  <img src="https://skillicons.dev/icons?i=swift" width="38" height="38" alt="Swift" />
 </div>
 
-### 💻 Frontend + Backend + Tools (Full Stack)
+### Frontend + Backend + Tools (Full Stack)
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=html" height="40" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" height="40" />
-  <img src="https://cdn.simpleicons.org/react/61DAFB" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" />
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" height="40" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" />
-  <img src="https://skillicons.dev/icons?i=mongodb" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" />
+  <img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML" />
+  <img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="42" height="42" alt="Tailwind CSS" />
+  <img src="https://skillicons.dev/icons?i=js" width="40" height="40" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts" width="40" height="40" alt="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=bootstrap" width="40" height="40" alt="Bootstrap" />
+  <img src="https://skillicons.dev/icons?i=react" width="42" height="42" alt="React" />
+  <img src="https://skillicons.dev/icons?i=redux" width="40" height="40" alt="Redux" />
+  <img src="https://skillicons.dev/icons?i=vite" width="42" height="42" alt="Vite" />
+  <img src="https://skillicons.dev/icons?i=python" width="42" height="42" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" alt="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" width="42" height="42" alt="Express.js" />
+  <img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="42" height="42" alt="Firebase" />
+  <img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" alt="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=postman" width="40" height="40" alt="Postman" />
+  <img src="https://skillicons.dev/icons?i=npm" width="44" height="44" alt="npm" />
+  <img src="https://skillicons.dev/icons?i=vscode" width="42" height="42" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=vercel" width="42" height="42" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=figma" width="44" height="44" alt="Figma" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="38" height="38" alt="Canva" />
 </div>
 
 ## 🚀 What I Do
